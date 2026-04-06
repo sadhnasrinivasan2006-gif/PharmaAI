@@ -1,0 +1,11 @@
+drug1,drug2,warning,severity
+paracetamol,ibuprofen,Generally safe,Low
+aspirin,warfarin,High risk of bleeding,High
+ibuprofen,warfarin,Increased bleeding risk,High
+paracetamol,alcohol,Liver damage risk,Medium
+amoxicillin,ibuprofen,No major interaction,Low
+aspirin,ibuprofen,Increased stomach bleeding risk,Medium
+metformin,alcohol,Risk of lactic acidosis,High
+lisinopril,ibuprofen,Reduced kidney function risk,Medium
+warfarin,alcohol,Increased bleeding risk,High
+ibuprofen,naproxen,Increased side effects,Medium
